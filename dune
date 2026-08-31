@@ -1,8 +1,4 @@
 ; Copyright © 2022-2025 SkyLabs AI.
-;
-; This file is CONFIDENTIAL AND PROPRIETARY to BlueRock. All rights reserved.
-;
-; Use of this file is only permitted subject to a separate written license agreement with BlueRock.
 
 (env
  (br_timing
